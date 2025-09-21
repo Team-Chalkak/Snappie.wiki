@@ -17,7 +17,7 @@
 - [AVFoundation 초점](https://github.com/Team-Chalkak/Snappie/wiki/AVFoundation-%EC%B4%88%EC%A0%90-%ED%99%9C%EC%9A%A9)
 
 ## 📍 Why ?
-- [왜 MVVM 사용해 ?](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
+- [왜 MVVM 사용해 ?](https://github.com/Team-Chalkak/Snappie/wiki/%EC%99%9C-MVVM-%EC%82%AC%EC%9A%A9%ED%95%B4-%3F)
 - [왜 Coordinator Pattern 사용해 ?](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
 - [왜 프레임 피드백을 위해 거리/위치/윤곽선/기울기 사용해 ?](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
 
