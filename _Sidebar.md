@@ -1,6 +1,6 @@
 # Welcome to Chalkak Wiki!
 - [🏠 Wiki Home](https://github.com/Team-Chalkak/Snappie/wiki)
-- [Ground Rule](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
+- [Ground Rule](https://github.com/Team-Chalkak/Snappie/wiki/Ground-Rule)
 - [Feature List](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
 - [Sprint](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
 
