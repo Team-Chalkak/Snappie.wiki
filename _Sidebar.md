@@ -7,7 +7,7 @@
 ## 📂 Development Log
 #### 기울기
 - [기울기 값 받아오기](https://github.com/Team-Chalkak/Snappie/wiki/%EA%B8%B0%EC%9A%B8%EA%B8%B0-%EA%B0%92-%EB%B0%9B%EC%95%84%EC%98%A4%EA%B8%B0)
-- [받아온 기울기 값 처리하기](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
+- [받아온 기울기 값 처리하기](https://github.com/Team-Chalkak/Snappie/wiki/%EB%B0%9B%EC%95%84%EC%98%A8-%EA%B8%B0%EC%9A%B8%EA%B8%B0-%EA%B0%92-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0)
 #### 실루엣
 - [실루엣](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/실루엣-오버레이)
 - [Task(Issue) 단위](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
