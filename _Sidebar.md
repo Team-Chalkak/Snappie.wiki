@@ -19,5 +19,5 @@
 ## 📍 Why ?
 - [왜 MVVM 사용해 ?](https://github.com/Team-Chalkak/Snappie/wiki/%EC%99%9C-MVVM-%EC%82%AC%EC%9A%A9%ED%95%B4-%3F)
 - [왜 Coordinator Pattern 사용해 ?](https://github.com/Team-Chalkak/Snappie/wiki/%EC%99%9C-Coordinator-Pattern-%EC%82%AC%EC%9A%A9%ED%95%B4-%3F)
-- [왜 프레임 피드백을 위해 거리/위치/윤곽선/기울기 사용해 ?](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
+- [왜 프레임 피드백을 위해 거리/위치/윤곽선/기울기 사용해 ?](https://github.com/Team-Chalkak/Snappie/wiki/%EC%99%9C-%ED%94%84%EB%A0%88%EC%9E%84-%ED%94%BC%EB%93%9C%EB%B0%B1%EC%9D%84-%EC%9C%84%ED%95%B4-%EA%B1%B0%EC%B9%98-%EC%9C%84%EC%B9%98-%EC%9C%A4%EA%B3%BD%EC%84%A0-%EA%B8%B0%EC%9A%B8%EA%B8%B0%EB%A5%BC-%EC%82%AC%EC%9A%A9%ED%95%B4%3F)
 
