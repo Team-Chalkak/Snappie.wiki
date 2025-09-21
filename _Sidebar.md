@@ -10,7 +10,6 @@
 - [받아온 기울기 값 처리하기](https://github.com/Team-Chalkak/Snappie/wiki/%EB%B0%9B%EC%95%84%EC%98%A8-%EA%B8%B0%EC%9A%B8%EA%B8%B0-%EA%B0%92-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0)
 #### 실루엣
 - [실루엣](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/실루엣-오버레이)
-- [Task(Issue) 단위](https://github.com/DeveloperAcademy-POSTECH/2025-C4-M15-Chalkak/wiki/Development-Log)
 #### 기능 단위 네이밍
 - [해상도/fps설정 로직](https://github.com/Team-Chalkak/Snappie/wiki/%ED%95%B4%EC%83%81%EB%8F%84-fps%EC%84%A4%EC%A0%95-%EB%A1%9C%EC%A7%81)
 - [CameraManger](https://github.com/Team-Chalkak/Snappie/wiki/CameraManager)
