@@ -87,9 +87,6 @@ case .newStep:
 
 새로운 화면 형태가 필요하면 `SubViews/OnboardingSubView.swift`에 새 View를 추가하고, `OnboardingView.swift`에서 해당 View를 호출합니다.
 
-
-이미지는 `Assets.xcassets`에 넣고, SwiftUI에서는 asset 이름으로 호출합니다.
-
 ## 정리
 
 온보딩을 수정할 때는 이 순서로 보면 됩니다.
