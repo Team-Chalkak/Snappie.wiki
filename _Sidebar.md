@@ -4,6 +4,9 @@
 - [Feature List](https://github.com/Team-Chalkak/Snappie/wiki/Feature-List)
 - [Sprint](https://github.com/Team-Chalkak/Snappie/wiki/Sprint)
 
+## 온보딩 리뉴얼
+- [Onboarding 구조](https://github.com/Team-Chalkak/Snappie/wiki/ONBOARDING-%EB%A6%AC%EB%89%B4%EC%96%BC-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%B6%94%EA%B0%80-%EB%B0%A9%EB%B2%95)
+
 ## 📂 Development Log
 #### 기울기
 - [기울기 값 받아오기](https://github.com/Team-Chalkak/Snappie/wiki/%EA%B8%B0%EC%9A%B8%EA%B8%B0-%EA%B0%92-%EB%B0%9B%EC%95%84%EC%98%A4%EA%B8%B0)
